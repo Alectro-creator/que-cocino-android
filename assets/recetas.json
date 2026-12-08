@@ -1,0 +1,763 @@
+[
+  {
+    "name": "Tortilla de huevo",
+    "cat": "Desayuno",
+    "time": 12,
+    "serv": 2,
+    "icon": "🍳",
+    "ingredients": [
+      [
+        "huevo",
+        "3 unidades"
+      ],
+      [
+        "cebolla",
+        "¼ unidad"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Pica la cebolla finamente.",
+      "Bate los huevos con la sal y añade la cebolla.",
+      "Calienta el aceite a fuego medio y vierte la mezcla.",
+      "Cocina ambos lados hasta que el huevo esté completamente cuajado."
+    ]
+  },
+  {
+    "name": "Pan con palta",
+    "cat": "Desayuno",
+    "time": 8,
+    "serv": 2,
+    "icon": "🥪",
+    "ingredients": [
+      [
+        "pan",
+        "2 unidades"
+      ],
+      [
+        "palta",
+        "1 unidad"
+      ],
+      [
+        "limón",
+        "½ unidad"
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Parte la palta y retira la semilla.",
+      "Aplasta la pulpa y mezcla con limón y sal.",
+      "Abre los panes y rellénalos con la mezcla."
+    ]
+  },
+  {
+    "name": "Avena con plátano",
+    "cat": "Desayuno",
+    "time": 15,
+    "serv": 2,
+    "icon": "🥣",
+    "ingredients": [
+      [
+        "avena",
+        "½ taza"
+      ],
+      [
+        "leche",
+        "2 tazas"
+      ],
+      [
+        "plátano",
+        "1 unidad"
+      ],
+      [
+        "canela",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Calienta la leche en una olla.",
+      "Agrega la avena y la canela; remueve hasta que espese.",
+      "Sirve y añade el plátano en rodajas."
+    ]
+  },
+  {
+    "name": "Arroz chaufa de pollo",
+    "cat": "Almuerzo",
+    "time": 25,
+    "serv": 2,
+    "icon": "🍚",
+    "ingredients": [
+      [
+        "arroz",
+        "2 tazas cocidas"
+      ],
+      [
+        "pollo",
+        "250 g"
+      ],
+      [
+        "huevo",
+        "2 unidades"
+      ],
+      [
+        "sillao",
+        "2 cucharadas"
+      ],
+      [
+        "cebolla china",
+        "2 tallos"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ]
+    ],
+    "steps": [
+      "Corta el pollo y la cebolla china.",
+      "Saltea el pollo en aceite hasta que esté bien cocido (74 °C en el centro).",
+      "Añade los huevos batidos y remueve hasta que cuajen.",
+      "Incorpora el arroz cocido, el sillao y la cebolla china. Saltea y sirve caliente."
+    ]
+  },
+  {
+    "name": "Arroz con pollo",
+    "cat": "Almuerzo",
+    "time": 45,
+    "serv": 2,
+    "icon": "🍛",
+    "ingredients": [
+      [
+        "arroz",
+        "1 taza"
+      ],
+      [
+        "pollo",
+        "2 presas"
+      ],
+      [
+        "culantro",
+        "½ taza"
+      ],
+      [
+        "cebolla",
+        "½ unidad"
+      ],
+      [
+        "ajo",
+        "2 dientes"
+      ],
+      [
+        "zanahoria",
+        "1 unidad"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ],
+      [
+        "sal",
+        "al gusto"
+      ],
+      [
+        "agua",
+        "2 tazas aprox."
+      ]
+    ],
+    "steps": [
+      "Sazona el pollo y dóralo en aceite.",
+      "Prepara un aderezo con cebolla, ajo y culantro licuado.",
+      "Agrega arroz, zanahoria y agua; incorpora el pollo.",
+      "Cocina tapado hasta que el arroz esté listo y el pollo alcance 74 °C en el centro."
+    ]
+  },
+  {
+    "name": "Lomo saltado",
+    "cat": "Almuerzo",
+    "time": 35,
+    "serv": 2,
+    "icon": "🥩",
+    "ingredients": [
+      [
+        "carne de res",
+        "300 g"
+      ],
+      [
+        "cebolla",
+        "1 unidad"
+      ],
+      [
+        "tomate",
+        "2 unidades"
+      ],
+      [
+        "papa",
+        "2 unidades"
+      ],
+      [
+        "sillao",
+        "2 cucharadas"
+      ],
+      [
+        "arroz",
+        "2 tazas cocidas"
+      ],
+      [
+        "aceite",
+        "3 cucharadas"
+      ]
+    ],
+    "steps": [
+      "Corta la carne, la cebolla, los tomates y las papas.",
+      "Fríe las papas hasta dorarlas y escúrrelas.",
+      "Saltea la carne hasta que esté cocida, agrega cebolla, tomate y sillao.",
+      "Sirve con papas y arroz caliente."
+    ]
+  },
+  {
+    "name": "Tallarines rojos",
+    "cat": "Almuerzo",
+    "time": 35,
+    "serv": 2,
+    "icon": "🍝",
+    "ingredients": [
+      [
+        "fideos",
+        "200 g"
+      ],
+      [
+        "tomate",
+        "3 unidades"
+      ],
+      [
+        "cebolla",
+        "½ unidad"
+      ],
+      [
+        "ajo",
+        "2 dientes"
+      ],
+      [
+        "zanahoria",
+        "1 unidad"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ],
+      [
+        "sal",
+        "al gusto"
+      ],
+      [
+        "agua",
+        "para cocer"
+      ]
+    ],
+    "steps": [
+      "Hierve los fideos según las instrucciones del paquete.",
+      "Sofríe la cebolla y el ajo en aceite.",
+      "Agrega el tomate picado y la zanahoria rallada; cocina hasta formar una salsa.",
+      "Sazona, mezcla con los fideos escurridos y sirve."
+    ]
+  },
+  {
+    "name": "Ensalada de atún",
+    "cat": "Cena",
+    "time": 15,
+    "serv": 2,
+    "icon": "🥗",
+    "ingredients": [
+      [
+        "atún",
+        "1 lata"
+      ],
+      [
+        "tomate",
+        "2 unidades"
+      ],
+      [
+        "cebolla",
+        "½ unidad"
+      ],
+      [
+        "lechuga",
+        "4 hojas"
+      ],
+      [
+        "limón",
+        "1 unidad"
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Lava las verduras y córtalas.",
+      "Escurre el atún y desmenúzalo.",
+      "Mezcla los ingredientes y aliña con limón y sal."
+    ]
+  },
+  {
+    "name": "Sopa de verduras",
+    "cat": "Cena",
+    "time": 30,
+    "serv": 2,
+    "icon": "🍲",
+    "ingredients": [
+      [
+        "papa",
+        "2 unidades"
+      ],
+      [
+        "zanahoria",
+        "1 unidad"
+      ],
+      [
+        "cebolla",
+        "½ unidad"
+      ],
+      [
+        "fideos",
+        "50 g"
+      ],
+      [
+        "agua",
+        "1 litro"
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Lava, pela y corta las verduras.",
+      "Hierve el agua y añade cebolla, papa y zanahoria.",
+      "Cuando las verduras estén casi blandas, incorpora los fideos.",
+      "Cocina hasta que todo esté tierno y sazona."
+    ]
+  },
+  {
+    "name": "Sándwich de pollo",
+    "cat": "Cena",
+    "time": 15,
+    "serv": 2,
+    "icon": "🥪",
+    "ingredients": [
+      [
+        "pan",
+        "2 unidades"
+      ],
+      [
+        "pollo",
+        "150 g cocido"
+      ],
+      [
+        "lechuga",
+        "2 hojas"
+      ],
+      [
+        "tomate",
+        "1 unidad"
+      ],
+      [
+        "mayonesa",
+        "2 cucharadas"
+      ]
+    ],
+    "steps": [
+      "Desmenuza el pollo previamente cocido.",
+      "Lava la lechuga y el tomate; corta el tomate.",
+      "Mezcla el pollo con mayonesa y rellena los panes junto con las verduras."
+    ]
+  },
+  {
+    "name": "Pescado a la plancha",
+    "cat": "Almuerzo",
+    "time": 25,
+    "serv": 2,
+    "icon": "🐟",
+    "ingredients": [
+      [
+        "pescado",
+        "2 filetes"
+      ],
+      [
+        "limón",
+        "1 unidad"
+      ],
+      [
+        "ajo",
+        "1 diente"
+      ],
+      [
+        "papa",
+        "2 unidades"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Lava las papas y sancóchalas hasta que estén blandas.",
+      "Sazona los filetes con ajo y sal.",
+      "Cocina en una sartén con aceite hasta que el pescado alcance 63 °C en el centro.",
+      "Sirve con papas y limón."
+    ]
+  },
+  {
+    "name": "Huevos revueltos con tomate",
+    "cat": "Cena",
+    "time": 12,
+    "serv": 2,
+    "icon": "🍳",
+    "ingredients": [
+      [
+        "huevo",
+        "3 unidades"
+      ],
+      [
+        "tomate",
+        "1 unidad"
+      ],
+      [
+        "cebolla",
+        "¼ unidad"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Pica el tomate y la cebolla.",
+      "Sofríe las verduras en aceite.",
+      "Incorpora los huevos batidos y remueve hasta que estén completamente cuajados.",
+      "Sazona y sirve."
+    ]
+  },
+  {
+    "name": "Ensalada de frutas",
+    "cat": "Desayuno",
+    "time": 10,
+    "serv": 2,
+    "icon": "🍓",
+    "ingredients": [
+      [
+        "plátano",
+        "1 unidad"
+      ],
+      [
+        "manzana",
+        "1 unidad"
+      ],
+      [
+        "papaya",
+        "1 taza"
+      ],
+      [
+        "naranja",
+        "1 unidad"
+      ]
+    ],
+    "steps": [
+      "Lava las frutas y pela el plátano, la papaya y la naranja.",
+      "Retira las semillas y corta las frutas en trozos pequeños.",
+      "Mezcla en un recipiente y sirve."
+    ]
+  },
+  {
+    "name": "Panqueques de plátano con chocolate",
+    "cat": "Desayuno",
+    "time": 20,
+    "serv": 2,
+    "icon": "🥞",
+    "ingredients": [
+      [
+        "plátano",
+        "1 unidad"
+      ],
+      [
+        "huevo",
+        "2 unidades"
+      ],
+      [
+        "avena",
+        "½ taza"
+      ],
+      [
+        "chocolate",
+        "30 g"
+      ],
+      [
+        "aceite",
+        "1 cucharadita"
+      ]
+    ],
+    "steps": [
+      "Aplasta el plátano y mezcla con los huevos y la avena.",
+      "Pica el chocolate e incorpóralo a la mezcla.",
+      "Calienta una sartén con aceite y vierte porciones de masa.",
+      "Cocina por ambos lados hasta que estén doradas y completamente cocidas."
+    ]
+  },
+  {
+    "name": "Yogur con frutas y chocolate",
+    "cat": "Desayuno",
+    "time": 8,
+    "serv": 2,
+    "icon": "🥣",
+    "ingredients": [
+      [
+        "yogur natural",
+        "2 tazas"
+      ],
+      [
+        "fresa",
+        "1 taza"
+      ],
+      [
+        "plátano",
+        "1 unidad"
+      ],
+      [
+        "chocolate",
+        "30 g"
+      ]
+    ],
+    "steps": [
+      "Lava las fresas y retira sus hojas.",
+      "Corta las fresas y el plátano en rodajas.",
+      "Distribuye el yogur en dos recipientes y agrega las frutas.",
+      "Pica o ralla el chocolate y espolvoréalo encima."
+    ]
+  },
+  {
+    "name": "Saltado de verduras",
+    "cat": "Almuerzo",
+    "time": 20,
+    "serv": 2,
+    "icon": "🥦",
+    "ingredients": [
+      [
+        "brócoli",
+        "1 taza"
+      ],
+      [
+        "zanahoria",
+        "1 unidad"
+      ],
+      [
+        "pimiento",
+        "1 unidad"
+      ],
+      [
+        "cebolla",
+        "½ unidad"
+      ],
+      [
+        "sillao",
+        "2 cucharadas"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ]
+    ],
+    "steps": [
+      "Lava y corta las verduras en trozos pequeños.",
+      "Calienta el aceite y saltea la cebolla y la zanahoria.",
+      "Incorpora el brócoli y el pimiento; cocina hasta que estén tiernos.",
+      "Añade el sillao, mezcla y sirve caliente."
+    ]
+  },
+  {
+    "name": "Arroz con verduras",
+    "cat": "Almuerzo",
+    "time": 25,
+    "serv": 2,
+    "icon": "🍚",
+    "ingredients": [
+      [
+        "arroz",
+        "1 taza"
+      ],
+      [
+        "zanahoria",
+        "1 unidad"
+      ],
+      [
+        "arvejas",
+        "½ taza"
+      ],
+      [
+        "pimiento",
+        "½ unidad"
+      ],
+      [
+        "ajo",
+        "1 diente"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ],
+      [
+        "agua",
+        "2 tazas aprox."
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Lava y corta las verduras; pica el ajo.",
+      "Sofríe el ajo y las verduras en aceite.",
+      "Agrega el arroz, el agua y la sal.",
+      "Cocina tapado a fuego bajo hasta que el arroz y las verduras estén tiernos."
+    ]
+  },
+  {
+    "name": "Lentejas con verduras",
+    "cat": "Almuerzo",
+    "time": 40,
+    "serv": 2,
+    "icon": "🍲",
+    "ingredients": [
+      [
+        "lentejas",
+        "1 taza"
+      ],
+      [
+        "zanahoria",
+        "1 unidad"
+      ],
+      [
+        "papa",
+        "1 unidad"
+      ],
+      [
+        "cebolla",
+        "½ unidad"
+      ],
+      [
+        "ajo",
+        "1 diente"
+      ],
+      [
+        "aceite",
+        "1 cucharada"
+      ],
+      [
+        "agua",
+        "3 tazas aprox."
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Enjuaga las lentejas y lava y corta las verduras.",
+      "Sofríe la cebolla y el ajo en aceite.",
+      "Agrega las lentejas y el agua; cocina a fuego medio.",
+      "Incorpora la papa y la zanahoria cuando las lentejas comiencen a ablandarse.",
+      "Cocina hasta que todo esté tierno y sazona al gusto."
+    ]
+  },
+  {
+    "name": "Crema de zapallo",
+    "cat": "Cena",
+    "time": 30,
+    "serv": 2,
+    "icon": "🥣",
+    "ingredients": [
+      [
+        "zapallo",
+        "400 g"
+      ],
+      [
+        "papa",
+        "1 unidad"
+      ],
+      [
+        "cebolla",
+        "½ unidad"
+      ],
+      [
+        "leche",
+        "½ taza"
+      ],
+      [
+        "aceite",
+        "1 cucharadita"
+      ],
+      [
+        "agua",
+        "2 tazas aprox."
+      ],
+      [
+        "sal",
+        "al gusto"
+      ]
+    ],
+    "steps": [
+      "Pela el zapallo y la papa y córtalos en cubos.",
+      "Sofríe la cebolla en aceite.",
+      "Añade el zapallo, la papa y el agua; cocina hasta que estén blandos.",
+      "Tritura o licúa con cuidado hasta obtener una crema.",
+      "Agrega la leche y la sal, calienta y sirve."
+    ]
+  },
+  {
+    "name": "Ensalada de manzana y zanahoria",
+    "cat": "Cena",
+    "time": 12,
+    "serv": 2,
+    "icon": "🥗",
+    "ingredients": [
+      [
+        "manzana",
+        "2 unidades"
+      ],
+      [
+        "zanahoria",
+        "2 unidades"
+      ],
+      [
+        "limón",
+        "1 unidad"
+      ],
+      [
+        "yogur natural",
+        "½ taza"
+      ]
+    ],
+    "steps": [
+      "Lava las manzanas y las zanahorias.",
+      "Ralla la zanahoria y corta las manzanas en tiras o cubos.",
+      "Mezcla con el jugo del limón para evitar que la manzana se oscurezca.",
+      "Añade el yogur natural, mezcla y sirve."
+    ]
+  }
+]

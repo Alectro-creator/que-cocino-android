@@ -1,0 +1,59 @@
+¿QUÉ COCINO? — ANDROID 1.0
+Proyecto académico | Flutter / Dart / Material 3 / SQLite
+
+CONTENIDO
+- 20 recetas exactas de la edición PC de morado intermedio.
+- Logo original corregido, iconos de Android, nombre ¿Qué cocino?.
+- Cuatro pantallas: inicio, ingredientes, resultados y detalle.
+- Base SQLite: platillos, ingredientes, pasos, ingredientes_usuario.
+- Despensa vacía inicialmente; CRUD persistente; validación de duplicados.
+- Coincidencias, filtros, cantidades, preparación, visto verde y aspa roja.
+- Sin servidor ni API externa. La app utiliza recursos locales.
+
+REQUISITOS PARA COMPILAR (no para usar la app)
+Flutter estable con Dart >= 3.4, Android SDK y herramientas de compilación.
+VS Code con extensiones Flutter y Dart. Internet para descargar dependencias
+la primera vez. Android Studio puede utilizarse para instalar el SDK.
+
+PASOS EN WINDOWS
+1. Extrae todo el ZIP en una ruta nueva, por ejemplo Documentos\que_cocino_android.
+2. En VS Code: Archivo > Abrir carpeta. Selecciona la carpeta que contiene pubspec.yaml.
+3. En Terminal > Nueva terminal ejecuta: flutter doctor -v
+   Corrige cualquier problema de Android toolchain. Si corresponde:
+   flutter doctor --android-licenses
+4. Ejecuta PREPARAR_ANDROID.cmd (o desde PowerShell: .\PREPARAR_ANDROID.cmd).
+   El script genera solo la estructura Android con flutter create en una carpeta
+   temporal; copia esa estructura, nombre e iconos; conserva el código Dart y
+   descarga dependencias. Puedes inspeccionar el script antes de ejecutarlo.
+5. Desde la terminal de VS Code:
+   flutter analyze
+   flutter test
+   flutter build apk --debug
+6. El APK de pruebas se genera en build/app/outputs/flutter-apk/app-debug.apk.
+   Puedes usar flutter run -d ID_DEL_DISPOSITIVO con un Android
+   conectado y depuración USB autorizada, o transferir el APK al celular.
+   No desactives las protecciones del sistema. La firma debug es para pruebas,
+   no para publicar en Google Play.
+
+Para preparar Android manualmente sin el script: genera un proyecto nuevo con
+flutter create --platforms=android --project-name que_cocino --org pe.quecocino
+--no-pub en otra carpeta (escribe el comando en una sola línea y añade el nombre
+ de la carpeta al final). Copia su carpeta android y .metadata a este proyecto;
+copia tools/AndroidManifest.xml a android/app/src/main/AndroidManifest.xml;
+copia las carpetas mipmap de tools/icons a android/app/src/main/res.
+Ejecuta flutter pub get y los comandos del paso 5.
+
+PRUEBAS EN CELULAR
+- Abrir y comprobar 0 ingredientes y 20 recetas en Explorar recetas.
+- Registrar Huevo, Cebolla, Aceite, Sal individualmente: tortilla 100%,
+  huevos revueltos con tomate 80%. Añadir Tomate: ambas al 100%.
+- Editar y eliminar; comprobar duplicado; cerrar y volver a abrir.
+- Verificar filtros, orden, cantidades, preparación, funcionamiento sin Internet.
+- Comprobar nombre e icono, botones y legibilidad en pantalla pequeña.
+
+ESTADO DE ENTREGA
+Código fuente preparado. La estructura específica de Gradle/Android se genera
+con Flutter instalado en Windows. No se ha compilado ni ejecutado Flutter en
+el entorno donde se creó este ZIP; los tests Dart se entregan para ejecutar.
+Las recetas, recursos, esquema SQL y lógica se han revisado estáticamente.
+La base se crea al primer inicio. No se incluye un APK precompilado.
